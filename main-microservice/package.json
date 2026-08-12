@@ -1,0 +1,17 @@
+{
+  "name": "teccartgpt-main-microservice",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Microservice principal de TeccartGPT",
+  "main": "express.js",
+  "scripts": {
+    "start": "node express.js",
+    "dev": "node --watch express.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^5.1.0",
+    "mongoose": "^8.12.1"
+  }
+}
